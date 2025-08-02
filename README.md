@@ -31,8 +31,8 @@ Learnings: Prototyping for a real application, live user testing.
  
 
 📫 How to Reach Me:
-Email: youremail@domain.com
-LinkedIn: linkedin.com/in/yourprofile (*link your profile URL)
+Email: angelinedossen@gmail.com
+LinkedIn: https://www.linkedin.com/in/angeline-dossen/
  
 
 📊 GitHub Stats: Coming soon!
